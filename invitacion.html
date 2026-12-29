@@ -4,8 +4,19 @@
 <meta charset="UTF-8" />
 <script src="./tema.js?v=67"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Invitación online — tu salón de fiestas</title>
-<meta property="og:type" content="website" /><meta property="og:site_name" content="tuweeb" /><meta property="og:title" content="Invitación online — tu salón de fiestas | tuweeb" /><meta property="og:description" content="Web 3D con reservas online e invitaciones para salones de fiestas." /><meta property="og:image" content="https://demo.tuweeb.com/assets/og-demo.jpg" /><meta name="twitter:card" content="summary_large_image" />
+<title>Invitación online — EL CASTILLO DE APPY</title>
+<meta name="description" content="Armá la invitación de tu fiesta en EL CASTILLO DE APPY y compartila por WhatsApp." />
+<link rel="canonical" href="https://appy.tuweeb.com/invitacion.html" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="es_AR" />
+<meta property="og:site_name" content="EL CASTILLO DE APPY" />
+<meta property="og:title" content="Invitación online — EL CASTILLO DE APPY" />
+<meta property="og:description" content="Armá la invitación de tu fiesta en EL CASTILLO DE APPY y compartila por WhatsApp." />
+<meta property="og:url" content="https://appy.tuweeb.com/invitacion.html" />
+<meta property="og:image" content="https://appy.tuweeb.com/assets/marca/og.jpg?v=1" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -88,7 +99,7 @@
   .hs-edad input::-webkit-outer-spin-button,.hs-edad input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
   .hs-fecha{left:22.2%;top:69.3%;width:18.6%;height:11.8%;border-radius:18px}
   .hs-hora{left:41.2%;top:69.3%;width:17.6%;height:11.8%;border-radius:18px}
-  /* Planeta Niños: zonas para editar con borde celeste al 50 % punteado que corre, y un cartelito arriba de cada una */
+  /* EL CASTILLO DE APPY: zonas para editar con borde celeste al 50 % punteado que corre, y un cartelito arriba de cada una */
   .hs,.hs:hover,.hs:focus-within{border:0!important;animation:none!important;background:transparent!important}
   .hs:hover,.hs:focus-within{background:rgba(91,200,255,.12)!important}
   .hs .mq{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
@@ -198,12 +209,12 @@
 <body>
 <a class="weeb-back" href="./">← Volver al sitio</a>
 <div class="wrap">
-  <div class="brand"><img src="./assets/models/planetaninos-logo.png" alt="Planeta Niños" /></div>
+  <div class="brand"><img src="./assets/models/planetaninos-logo.png" alt="EL CASTILLO DE APPY" /></div>
   <div class="main">
     <div class="side">
       <div class="hd">
         <div class="eyebrow">Invitaciones online</div>
-        <h1>Armá la invitación de tu fiesta en <em>Planeta Niños</em></h1>
+        <h1>Armá la invitación de tu fiesta en <em>EL CASTILLO DE APPY</em></h1>
         <p class="lead">Tocás la invitación, completás los datos del festejo y la mandás por WhatsApp con la imagen o el video, la hora, la dirección y el mapa.</p>
         <ol class="steps">
           <li><i>1</i><span>Tocá el círculo y subí la foto<small>La del cumpleañero</small></span></li>
@@ -275,7 +286,7 @@
       </div>
     </div>
   </div>
-  <p class="note" style="text-align:center"><span id="ftNom">Planeta Niños</span> · <span id="ftDir">Av. Los Cisnes 2351, Oro Verde</span><span id="ftWa"> · WhatsApp <a href="https://wa.me/5493436222263" style="color:inherit">343 622 22 63</a></span></p>
+  <p class="note" style="text-align:center"><span id="ftNom">EL CASTILLO DE APPY</span> · <span id="ftDir">Gral. Manuel Belgrano 375, Neuquén</span><span id="ftWa"> · WhatsApp <a href="https://wa.me/5492994010367" style="color:inherit">299 401 0367</a></span></p>
 </div>
 
 <script>
@@ -305,8 +316,8 @@
     var ac = CanvasGradient.prototype.addColorStop;
     CanvasGradient.prototype.addColorStop = function (o, c) { return ac.call(this, o, map(c)); };
   })();
-  /* datos del lugar: en una demo, los de la demo (o genéricos si todavía no los cargó); fuera de la demo, los de Planeta Niños */
-  var LUGAR = 'Av. Los Cisnes 2351, Oro Verde', NEG = 'Planeta Niños', WA = '5493436222263', WA_TXT = '343 622 22 63', MAPSURL = '', GENERICA = false;
+  /* datos del lugar: en una demo, los de la demo (o genéricos si todavía no los cargó); fuera de la demo, los de EL CASTILLO DE APPY */
+  var LUGAR = 'Gral. Manuel Belgrano 375, Neuquén', NEG = 'EL CASTILLO DE APPY', WA = '5492994010367', WA_TXT = '299 401 0367', MAPSURL = '', GENERICA = false;
   function datosLugar() {
     var T = window.TEMA, D = T && T.datosDemo && T.datosDemo(); if (!D) return;
     NEG = D.nombre || 'Tu salón de fiestas';
@@ -613,7 +624,7 @@
     }
     BGD = cv; BGDKEY = key; STK = null; rerender();
   }
-  /* fondo: la imagen de Planeta Niños (marciano, cartel, nena y nene). Mientras carga, el fondo de confites de siempre. */
+  /* fondo: la imagen de EL CASTILLO DE APPY (marciano, cartel, nena y nene). Mientras carga, el fondo de confites de siempre. */
   var FONDO_IMG = new Image(); FONDO_IMG.onload = function () { rerender(); }; FONDO_IMG.src = './assets/inv/fondo-base.jpg';   /* fondo de ejemplo (temática Spiderman), sin logo: el logo de cada salón va arriba */
   function drawBG(c, t) {
     c.fillStyle = '#fdf8f4'; c.fillRect(0, 0, W, H);
@@ -676,7 +687,7 @@
   /* cada color de la marca, en una versión con cuerpo para las piezas (ni muy claro ni muy oscuro) y su canto más oscuro */
   function pieza(hsl) { var s2 = hsl[1] < .12 ? hsl[1] : Math.max(.5, hsl[1]), l = Math.min(.56, Math.max(.36, hsl[2])); return [hslHex(hsl[0], s2, l), hslHex(hsl[0], s2, l * .72)]; }
   function paleta() {
-    var T = window.TEMA || {}, F = T.demo || {}, L = [T.color || F.color, T.color2 || F.color2, T.color3 || F.color3, T.color4 || F.color4].map(hexRgb)   /* web propia (Planeta Niños): los colores de su ficha */.filter(Boolean).map(rgbHsl);
+    var T = window.TEMA || {}, F = T.demo || {}, L = [T.color || F.color, T.color2 || F.color2, T.color3 || F.color3, T.color4 || F.color4].map(hexRgb)   /* web propia (EL CASTILLO DE APPY): los colores de su ficha */.filter(Boolean).map(rgbHsl);
     if (!L.length) L = [rgbHsl([230, 105, 55])];
     var vivos = L.filter(function (x) { return x[1] >= .12; }); if (!vivos.length) vivos = L;
     while (vivos.length < 4) { var b = vivos[0], k = vivos.length; vivos.push([b[0] + [0, 150, 210, 60][k], Math.max(.55, b[1]), .5]); }
@@ -773,7 +784,7 @@
 
   // Dibuja un cuadro de la invitación. c: contexto, k: escala (ancho / 1080), t: segundos
   function draw(c, k, tAbs) {
-    /* Planeta Niños: el fondo trae todo lo fijo; acá van los datos que cambian y la animación.
+    /* EL CASTILLO DE APPY: el fondo trae todo lo fijo; acá van los datos que cambian y la animación.
        Animación (13 s): entrada escalonada (0-3 s) y después todo sigue vivo: cámara que se acerca y vuelve, nombre en ola,
        edad que late, foto que respira con destellos, brillos que cruzan cintas y placas, estrellas que titilan y confeti.
        El último cuadro (y la vista quieta, t >= 90) es la invitación completa y quieta. */
@@ -1277,7 +1288,7 @@
     if (MAPSURL) return MAPSURL;
     if (GENERICA) return '';
     var dm = window.TEMA && TEMA.demo;
-    return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(dm ? NEG + ', ' + LUGAR : 'Planeta Niños, ' + LUGAR + ', Entre Ríos');
+    return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(dm ? NEG + ', ' + LUGAR : 'EL CASTILLO DE APPY, ' + LUGAR + ', Entre Ríos');
   }
   function textoWa() {
     var S = state(), l = ['¡Estás invitado al cumple de ' + S.nombre + '! 🎉'];
